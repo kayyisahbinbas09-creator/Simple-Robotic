@@ -95,3 +95,25 @@ document.querySelectorAll('.copy-btn').forEach(btn => {
     window.setTimeout(() => { btn.textContent = label; }, 1800);
   });
 });
+
+// Cadangan lokasi gambar: jika sebuah gambar tidak ditemukan di folder assets/,
+// coba cari file dengan nama yang sama di folder yang sama dengan index.html.
+// Jadi website tetap berjalan, baik file gambar ditaruh di assets/ maupun sejajar dengan index.html.
+(function () {
+  function tryRoot(img) {
+    if (img.dataset.rootTried) return;
+    img.dataset.rootTried = '1';
+    const name = (img.getAttribute('src') || '').split('/').pop();
+    if (name) img.src = name;
+  }
+  document.querySelectorAll('img').forEach(img => {
+    img.addEventListener('error', () => tryRoot(img));
+    if (img.complete && img.naturalWidth === 0) tryRoot(img);
+  });
+  const icon = document.querySelector('link[rel="icon"]');
+  if (icon) {
+    const probe = new Image();
+    probe.onerror = () => { icon.href = 'kiyyo-icon.png'; };
+    probe.src = icon.getAttribute('href');
+  }
+})();
