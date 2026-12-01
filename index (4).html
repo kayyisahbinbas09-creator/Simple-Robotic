@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Belajar robotik dari dasar, eksplorasi proyek, dan kembangkan kreativitas bersama simplerobotic.">
+  <meta name="theme-color" content="#2E5AA7">
+  <title>simplerobotic — Start Your Robotics Journey Here!</title>
+  <link rel="icon" type="image/png" href="assets/mascot/kiyyo-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>.hero .kiyyo{animation:none;opacity:1}.loading-screen{display:none}</style></noscript>
+</head>
+<body>
+  <div class="loading-screen" id="loadingScreen" aria-label="Memuat simplerobotic">
+    <img class="kiyyo kiyyo-loading" src="assets/mascot/kiyyo.webp" alt="Kiyyo, maskot simplerobotic" width="446" height="473">
+    <p>Menyiapkan pengalaman belajarmu...</p>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="simplerobotic beranda">
+      <span class="brand-mark">S</span><span>simplerobotic</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Beranda</a>
+      <a href="#showcase">Proyek</a>
+      <a href="#guides">Panduan Belajar</a>
+      <a href="#about">Tentang</a>
+    </nav>
+    <div class="search-wrap">
+      <label class="sr-only" for="siteSearch">Cari tutorial proyek atau panduan belajar</label>
+      <input id="siteSearch" type="search" placeholder="Cari materi..." autocomplete="off">
+      <div id="searchResults" class="search-results" role="listbox" hidden></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">BELAJAR • BERKARYA • BEREKSPERIMEN</p>
+        <h1>Start Your Robotics Journey Here!</h1>
+        <p>Belajar robotik dari dasar, eksplorasi berbagai proyek menarik, dan kembangkan kreativitasmu bersama simplerobotic.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#showcase">Jelajahi Proyek</a>
+          <a class="button button-secondary" href="#guides">Mulai Belajar</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img class="kiyyo" src="assets/mascot/kiyyo.webp" alt="Kiyyo, maskot simplerobotic" width="446" height="473">
+      </div>
+    </section>
+
+    <section class="section" id="showcase">
+      <div class="section-heading">
+        <p class="eyebrow">PROJECT SHOWCASE</p>
+        <h2>Jelajahi Proyek</h2>
+        <p>Lihat berbagai proyek robotik yang bisa kamu pelajari dan kembangkan.</p>
+      </div>
+      <div class="card-grid project-grid" id="projectCards">
+        <article class="project-card"><a class="poster-link" href="#tutorial-smart-parking" aria-label="Lihat tutorial Smart Parking AI"><img class="poster" src="assets/posters/poster-smart-parking-ai.webp" alt="Poster proyek Smart Parking AI" width="595" height="842"></a><h3>Smart Parking AI</h3><a href="#tutorial-smart-parking">Lihat tutorial →</a></article>
+        <article class="project-card"><a class="poster-link" href="#tutorial-line-follower" aria-label="Lihat tutorial Line Follower"><img class="poster" src="assets/posters/poster-line-follower.webp" alt="Poster proyek Line Follower" width="595" height="842"></a><h3>Line Follower</h3><a href="#tutorial-line-follower">Lihat tutorial →</a></article>
+        <article class="project-card"><a class="poster-link" href="#tutorial-hand-gesture" aria-label="Lihat tutorial Hand Gesture AI"><img class="poster" src="assets/posters/poster-hand-gesture-ai.webp" alt="Poster proyek Hand Gesture AI" width="595" height="842"></a><h3>Hand Gesture AI</h3><a href="#tutorial-hand-gesture">Lihat tutorial →</a></article>
+        <article class="project-card"><a class="poster-link" href="#tutorial-transporter" aria-label="Lihat tutorial Robot Transporter"><img class="poster" src="assets/posters/poster-robot-transporter.webp" alt="Poster proyek Robot Transporter" width="588" height="833"></a><h3>Robot Transporter</h3><a href="#tutorial-transporter">Lihat tutorial →</a></article>
+        <article class="project-card"><a class="poster-link" href="#tutorial-bluetooth" aria-label="Lihat tutorial Robot Bluetooth"><img class="poster" src="assets/posters/poster-robot-bluetooth.webp" alt="Poster proyek Robot Bluetooth" width="595" height="842"></a><h3>Robot Bluetooth</h3><a href="#tutorial-bluetooth">Lihat tutorial →</a></article>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="tutorials">
+      <div class="section-heading">
+        <p class="eyebrow">PROJECT TUTORIALS</p>
+        <h2>Project Tutorials</h2>
+        <p>Pilih proyek untuk melihat materi, komponen, langkah-langkah, kode, dan demonstrasinya.</p>
+      </div>
+      <div class="card-grid tutorial-grid">
+        <a class="tutorial-card" href="#tutorial-robot-dasar"><span class="card-icon">⚙</span><h3>Robot Dasar</h3><p>Kenali bentuk dan komponen utama robot sederhana.</p><span>Pelajari →</span></a>
+        <a class="tutorial-card" href="#tutorial-bluetooth"><span class="card-icon">⌁</span><h3>Robot Bluetooth</h3><p>Kendalikan robot lewat tombol arah di website dengan Bluetooth.</p><span>Pelajari →</span></a>
+        <a class="tutorial-card" href="#tutorial-hand-gesture"><span class="card-icon">✋</span><h3>Hand Gesture AI</h3><p>Kendalikan robot dengan gerakan tangan yang dikenali kamera dan AI.</p><span>Pelajari →</span></a>
+        <a class="tutorial-card" href="#tutorial-line-follower"><span class="card-icon">〰</span><h3>Line Follower</h3><p>Robot yang mengikuti jalur dengan bantuan sensor IR.</p><span>Pelajari →</span></a>
+        <a class="tutorial-card" href="#tutorial-transporter"><span class="card-icon">⚒</span><h3>Robot Transporter</h3><p>Robot dengan gripper untuk mengambil dan memindahkan benda.</p><span>Pelajari →</span></a>
+        <a class="tutorial-card" href="#tutorial-smart-parking"><span class="card-icon">P</span><h3>Smart Parking AI</h3><p>Sistem parkir pintar dengan sensor, gerbang otomatis, dan data di Firebase.</p><span>Pelajari →</span></a>
+      </div>
+
+      <div class="tutorial-details">
+        <article class="detail-panel guide-article tutorial-article" id="tutorial-robot-dasar"><header class="guide-header"><p class="eyebrow">TUTORIAL PROYEK • DASAR</p><h3>Robot Dasar</h3><p class="guide-lead">Kenali bentuk dan komponen utama sebuah robot sederhana. Robot ini menjadi dasar untuk beberapa proyek berikutnya.</p><nav class="guide-toc" aria-label="Isi tutorial"><a href="#rd-pengenalan">Pengenalan</a><a href="#rd-hasil">Hasil Akhir</a><a href="#rd-komponen">Komponen</a><a href="#rd-cara-kerja">Cara Kerja</a><a href="#rd-langkah">Langkah</a><a href="#rd-kode">Source Code</a><a href="#rd-video">Video</a><a href="#rd-tips">Tips</a></nav></header><section class="guide-block" id="rd-pengenalan" aria-labelledby="rd-pengenalan-title"><p class="block-label">PROJECT INTRODUCTION</p><h4 id="rd-pengenalan-title">Pengenalan Proyek</h4><p><strong>Robot Dasar</strong> adalah proyek pengenalan untuk memahami bentuk dan komponen utama sebuah robot sederhana.</p><p>Robot ini menjadi dasar untuk proyek lain, yaitu <a href="#tutorial-bluetooth">Robot Bluetooth</a>, <a href="#tutorial-hand-gesture">Hand Gesture AI</a>, dan <a href="#tutorial-line-follower">Line Follower</a>.</p><h5>Apa itu robot?</h5><p>Robot adalah mesin yang bisa bergerak atau bekerja dengan mengikuti program yang dibuat manusia.</p></section><section class="guide-block" id="rd-hasil" aria-labelledby="rd-hasil-title"><p class="block-label">FINAL RESULT</p><h4 id="rd-hasil-title">Hasil Akhir</h4><p>Robot ini menjadi fondasi untuk beberapa proyek robot berikutnya.</p></section><section class="guide-block" id="rd-komponen" aria-labelledby="rd-komponen-title"><p class="block-label">COMPONENTS</p><h4 id="rd-komponen-title">Komponen yang Dibutuhkan</h4><p>Berikut komponen dasar robot dan fungsinya secara umum.</p><div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Komponen</th><th scope="col">Fungsi secara umum</th></tr></thead><tbody><tr><th scope="row">Ban dan dinamo motor</th><td>Dinamo mengubah listrik menjadi putaran. Putaran itu menggerakkan ban sehingga robot bisa berjalan.</td></tr><tr><th scope="row">L298N Mini</th><td>Umumnya berfungsi sebagai driver motor, yaitu perantara agar motor bisa dikendalikan oleh pengendali.</td></tr><tr><th scope="row">Impraboard</th><td>Bahan untuk badan robot, bersama alas akrilik.</td></tr><tr><th scope="row">Sensor IR</th><td>Sensor inframerah. Umumnya dipakai untuk mendeteksi benda atau perbedaan permukaan di depannya.</td></tr><tr><th scope="row">Baterai</th><td>Sumber listrik untuk robot.</td></tr><tr><th scope="row">TP5100</th><td>Umumnya modul untuk mengisi baterai. Peran tepatnya pada robot ini akan dilengkapi.</td></tr><tr><th scope="row">micro:bit</th><td>Pengendali robot. Komponen ini menjalankan program dan memberi perintah.</td></tr><tr><th scope="row">iObit</th><td>Fungsi dan cara pemasangannya akan dilengkapi sesuai dokumentasi pemilik website.</td></tr></tbody></table></div><p class="callout info"><strong>Catatan:</strong> jumlah dan spesifikasi tiap komponen belum dikonfirmasi. Badan robot memakai impraboard dan alas akrilik, dan bentuknya boleh disesuaikan dengan kebutuhan dan kreativitasmu.</p></section><section class="guide-block" id="rd-cara-kerja" aria-labelledby="rd-cara-kerja-title"><p class="block-label">HOW IT WORKS</p><h4 id="rd-cara-kerja-title">Cara Kerja</h4><p>Secara sederhana, robot bekerja seperti ini:</p><ul class="check-list"><li><strong>Pengendali</strong> (micro:bit) menjalankan program dan memberi perintah.</li><li><strong>Motor dan roda</strong> menggerakkan robot sesuai perintah itu.</li><li><strong>Baterai</strong> memberi listrik. Robot membutuhkannya karena motor, pengendali, dan sensor sama-sama memerlukan energi untuk bekerja.</li></ul><p class="note-left">Penjelasan ini bersifat umum. Jalur kabel sebenarnya mengikuti dokumentasi asli proyek.</p></section><section class="guide-block" id="rd-langkah" aria-labelledby="rd-langkah-title"><p class="block-label">STEP-BY-STEP</p><h4 id="rd-langkah-title">Tutorial Langkah demi Langkah</h4><ol class="steps"><li><h5>Kenali robot dan komponennya</h5><p>Baca tabel komponen di atas sampai kamu tahu fungsi tiap bagian.</p></li><li><h5>Siapkan komponen</h5><p>Kumpulkan komponen dasar yang ada pada daftar.</p></li><li><h5>Siapkan badan robot</h5><p>Badan robot dibuat dari impraboard dan alas akrilik. Bentuknya dapat disesuaikan selama mengikuti rancangan proyek.</p></li><li><h5>Pemasangan komponen</h5><p>Urutan pemasangan motor, driver, baterai, micro:bit, iObit, dan sensor akan dilengkapi sesuai dokumentasi asli.</p></li><li><h5>Lanjut ke proyek berikutnya</h5><p>Setelah mengenal robot dasar, kamu bisa melanjutkan ke <a href="#tutorial-bluetooth">Robot Bluetooth</a>, <a href="#tutorial-hand-gesture">Hand Gesture AI</a>, atau <a href="#tutorial-line-follower">Line Follower</a>.</p></li></ol></section><section class="guide-block" id="rd-kode" aria-labelledby="rd-kode-title"><p class="block-label">SOURCE CODE</p><h4 id="rd-kode-title">Source Code</h4><p>Robot Dasar tidak memiliki program khusus. Program dijelaskan di tutorial masing-masing proyek.</p></section><section class="guide-block" id="rd-video" aria-labelledby="rd-video-title"><p class="block-label">DEMONSTRATION VIDEO</p><h4 id="rd-video-title">Video Demonstrasi</h4><p class="placeholder-copy">Link video demonstrasi akan ditambahkan.</p></section><section class="guide-block" id="rd-tips" aria-labelledby="rd-tips-title"><p class="block-label">TIPS &amp; NOTES</p><h4 id="rd-tips-title">Tips dan Catatan</h4><ul class="check-list"><li>Badan robot boleh dibuat kreatif, asalkan tetap mengikuti rancangan proyek.</li></ul></section></article>
+        <article class="detail-panel guide-article tutorial-article" id="tutorial-bluetooth"><header class="guide-header"><p class="eyebrow">TUTORIAL PROYEK • MICRO:BIT</p><h3>Robot Bluetooth</h3><p class="guide-lead">Kendalikan robot lewat website dengan tombol arah, menggunakan Bluetooth dan micro:bit.</p><nav class="guide-toc" aria-label="Isi tutorial"><a href="#bt-pengenalan">Pengenalan</a><a href="#bt-hasil">Hasil Akhir</a><a href="#bt-komponen">Komponen</a><a href="#bt-cara-kerja">Cara Kerja</a><a href="#bt-langkah">Langkah</a><a href="#bt-kode">Source Code</a><a href="#bt-video">Video</a><a href="#bt-tips">Tips</a></nav></header><section class="guide-block" id="bt-pengenalan" aria-labelledby="bt-pengenalan-title"><p class="block-label">PROJECT INTRODUCTION</p><h4 id="bt-pengenalan-title">Pengenalan Proyek</h4><p><strong>Robot Bluetooth</strong> adalah robot yang dapat dikendalikan melalui website menggunakan tombol arah.</p><p>Pengguna dapat menggerakkan robot ke depan, belakang, kiri, kanan, dan menghentikannya lewat koneksi Bluetooth dengan micro:bit.</p><p>Robot ini memakai bentuk dasar dan komponen yang sama dengan Robot Dasar.</p></section><section class="guide-block" id="bt-hasil" aria-labelledby="bt-hasil-title"><p class="block-label">FINAL RESULT</p><h4 id="bt-hasil-title">Hasil Akhir</h4><p>Hasilnya adalah robot yang bisa digerakkan maju, mundur, kiri, dan kanan lewat tombol di website. Lihat demonstrasinya pada bagian Video Demonstrasi.</p></section><section class="guide-block" id="bt-komponen" aria-labelledby="bt-komponen-title"><p class="block-label">COMPONENTS</p><h4 id="bt-komponen-title">Komponen yang Dibutuhkan</h4><p class="callout info"><strong>Komponen dasar:</strong> bentuk robot dan komponen dasarnya sama dengan tutorial Robot Dasar, jadi tidak ditulis ulang di sini. <a href="#tutorial-robot-dasar">Buka tutorial Robot Dasar →</a></p></section><section class="guide-block" id="bt-cara-kerja" aria-labelledby="bt-cara-kerja-title"><p class="block-label">HOW IT WORKS</p><h4 id="bt-cara-kerja-title">Cara Kerja</h4><ol class="plain-steps"><li>Pengguna membuka halaman web controller.</li><li>Pengguna menghubungkan website dengan micro:bit melalui Bluetooth.</li><li>Pengguna menekan tombol arah pada D-pad.</li><li>Website mengirim perintah melalui Bluetooth UART.</li><li>micro:bit menerima perintah dan menjalankan program motor.</li><li>Robot bergerak sesuai perintah yang diterima.</li></ol><h5>Perintah yang digunakan</h5><div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Perintah</th><th scope="col">Artinya</th></tr></thead><tbody><tr><th scope="row"><code>up</code></th><td>Maju</td></tr><tr><th scope="row"><code>down</code></th><td>Mundur</td></tr><tr><th scope="row"><code>left</code></th><td>Kiri</td></tr><tr><th scope="row"><code>right</code></th><td>Kanan</td></tr><tr><th scope="row"><code>stop</code></th><td>Berhenti</td></tr></tbody></table></div></section><section class="guide-block" id="bt-langkah" aria-labelledby="bt-langkah-title"><p class="block-label">STEP-BY-STEP</p><h4 id="bt-langkah-title">Tutorial Langkah demi Langkah</h4><ol class="steps"><li><h5>Kenali program micro:bit</h5><p>Program ditulis dengan MakeCode Python. Tugasnya menerima perintah lewat Bluetooth lalu menjalankan motor. Kode lengkapnya ada di bagian Source Code.</p></li><li><h5>Kenali koneksi Bluetooth</h5><p>Bluetooth adalah cara dua perangkat saling mengirim data tanpa kabel. Di proyek ini, Bluetooth UART dipakai untuk mengirim perintah berbentuk teks dari website ke micro:bit.</p></li><li><h5>Buka web controller</h5><p>Buka halaman web controller. Tautannya akan ditambahkan.</p></li><li><h5>Hubungkan website dengan micro:bit</h5><p>Ikuti petunjuk koneksi pada controller. Saat Bluetooth terhubung, micro:bit menampilkan ikon HAPPY. Saat terputus, micro:bit menampilkan ikon NO.</p></li><li><h5>Gunakan tombol D-pad</h5><p>Tekan tombol arah untuk mengirim perintah <code>up</code>, <code>down</code>, <code>left</code>, atau <code>right</code>. Tombol stop mengirim perintah <code>stop</code>.</p></li><li><h5>Coba setiap arah gerakan</h5><p>Coba satu per satu: maju, mundur, kiri, kanan, lalu berhenti. Amati apakah robot bergerak sesuai tombol yang ditekan.</p></li></ol></section><section class="guide-block" id="bt-kode" aria-labelledby="bt-kode-title"><p class="block-label">SOURCE CODE</p><h4 id="bt-kode-title">Source Code</h4><p>Kode ini ditulis dengan <strong>MakeCode Python</strong> untuk micro:bit. Informasi programnya:</p><ul class="check-list"><li>Menggunakan Bluetooth UART dengan pemisah perintah newline.</li><li>Membaca perintah melalui <code>receivedString</code>.</li><li>Menggunakan pin motor P0, P1, P2, dan P8.</li><li>Menampilkan ikon HAPPY saat Bluetooth terhubung dan ikon NO saat terputus.</li><li>Menggunakan ikon SQUARE saat layanan UART dimulai.</li></ul><div class="code-card"><div class="code-head"><span>MakeCode Python • micro:bit</span><button class="copy-btn" type="button" data-copy-target="code-bluetooth" disabled>Salin Kode</button></div><pre class="code-block"><code id="code-bluetooth" class="is-placeholder"># Kode MakeCode Python asli Robot Bluetooth akan ditambahkan di sini.</code></pre></div><p class="note-left">Kode asli belum diberikan. Bagian ini akan diisi dengan kode asli dari pemilik website.</p><p class="callout info"><strong>Catatan:</strong> informasi pin berasal dari kode. Jalur kabel fisik ke komponen lain mengikuti dokumentasi asli.</p><h5>Web Controller</h5><ul class="check-list"><li>D-pad untuk kontrol manual dengan tombol arah.</li><li>Tombol stop.</li><li>Koneksi Bluetooth UART dengan micro:bit.</li></ul><div class="asset-placeholder controller-placeholder"><strong>Web controller belum tersedia</strong><span>Tautan atau file web controller asli akan ditambahkan.</span></div><p class="note-left">Desain controller hanya contoh demonstrasi fitur, bukan desain website simplerobotic.</p></section><section class="guide-block" id="bt-video" aria-labelledby="bt-video-title"><p class="block-label">DEMONSTRATION VIDEO</p><h4 id="bt-video-title">Video Demonstrasi</h4><p>Tonton demonstrasi proyek ini di YouTube:</p><a class="button button-primary" href="https://youtu.be/0U3kONbLM_s?si=negR8yqFugbfCL3g" target="_blank" rel="noopener noreferrer">Tonton video demonstrasi ↗</a></section><section class="guide-block" id="bt-tips" aria-labelledby="bt-tips-title"><p class="block-label">TIPS &amp; NOTES</p><h4 id="bt-tips-title">Tips dan Catatan</h4><ul class="check-list"><li>Sambungan Bluetooth dari browser umumnya hanya didukung di browser tertentu, seperti Chrome atau Edge. Pastikan browser yang kamu pakai didukung oleh controller.</li><li>Jika robot tidak bergerak, pastikan ikon HAPPY sudah muncul di micro:bit sebelum menekan tombol.</li><li>Wiring fisik mengikuti dokumentasi asli proyek, yang akan dilengkapi.</li></ul></section></article>
+        <article class="detail-panel guide-article tutorial-article" id="tutorial-hand-gesture"><header class="guide-header"><p class="eyebrow">TUTORIAL PROYEK • AI</p><h3>Hand Gesture AI</h3><p class="guide-lead">Kendalikan robot dengan gerakan tangan yang dikenali oleh kamera dan model AI.</p><nav class="guide-toc" aria-label="Isi tutorial"><a href="#hg-pengenalan">Pengenalan</a><a href="#hg-hasil">Hasil Akhir</a><a href="#hg-komponen">Komponen</a><a href="#hg-cara-kerja">Cara Kerja</a><a href="#hg-langkah">Langkah</a><a href="#hg-kode">Source Code</a><a href="#hg-video">Video</a><a href="#hg-tips">Tips</a></nav></header><section class="guide-block" id="hg-pengenalan" aria-labelledby="hg-pengenalan-title"><p class="block-label">PROJECT INTRODUCTION</p><h4 id="hg-pengenalan-title">Pengenalan Proyek</h4><p><strong>Hand Gesture AI</strong> adalah robot yang dapat dikendalikan menggunakan gerakan tangan melalui kamera.</p><p>Berbeda dari <a href="#tutorial-bluetooth">Robot Bluetooth</a> yang memakai tombol arah, proyek ini memakai model AI untuk mengenali gerakan tangan, lalu mengubahnya menjadi perintah gerak robot.</p><p>Robot ini memakai bentuk dasar, komponen, dan program micro:bit yang sama dengan Robot Bluetooth.</p></section><section class="guide-block" id="hg-hasil" aria-labelledby="hg-hasil-title"><p class="block-label">FINAL RESULT</p><h4 id="hg-hasil-title">Hasil Akhir</h4><p>Hasilnya adalah robot yang bergerak mengikuti gerakan tangan yang dikenali kamera. Lihat demonstrasinya pada bagian Video Demonstrasi.</p></section><section class="guide-block" id="hg-komponen" aria-labelledby="hg-komponen-title"><p class="block-label">COMPONENTS</p><h4 id="hg-komponen-title">Komponen yang Dibutuhkan</h4><p class="callout info"><strong>Komponen dasar:</strong> bentuk robot dan komponen dasarnya sama dengan tutorial Robot Dasar, jadi tidak ditulis ulang di sini. <a href="#tutorial-robot-dasar">Buka tutorial Robot Dasar →</a></p></section><section class="guide-block" id="hg-cara-kerja" aria-labelledby="hg-cara-kerja-title"><p class="block-label">HOW IT WORKS</p><h4 id="hg-cara-kerja-title">Cara Kerja</h4><ol class="plain-steps"><li>Pengguna membuka web controller.</li><li>Pengguna mengaktifkan fitur kamera.</li><li>Kamera menangkap gerakan tangan.</li><li>Model Teachable Machine memprediksi gerakan tangan.</li><li>Website mengubah hasil prediksi menjadi perintah arah.</li><li>Perintah dikirim ke micro:bit melalui Bluetooth.</li><li>Robot bergerak sesuai gerakan tangan yang dikenali.</li></ol><h5>Gerakan yang digunakan</h5><div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Gerakan tangan</th><th scope="col">Gerak robot</th></tr></thead><tbody><tr><th scope="row">Tangan menunjukkan arah atas</th><td>Maju</td></tr><tr><th scope="row">Tangan menunjukkan arah bawah</th><td>Mundur</td></tr><tr><th scope="row">Tangan menunjukkan arah kiri</th><td>Kiri</td></tr><tr><th scope="row">Tangan menunjukkan arah kanan</th><td>Kanan</td></tr></tbody></table></div><p class="note-left">Pemetaan kelas pada model harus sesuai dengan kode asli controller.</p></section><section class="guide-block" id="hg-langkah" aria-labelledby="hg-langkah-title"><p class="block-label">STEP-BY-STEP</p><h4 id="hg-langkah-title">Tutorial Langkah demi Langkah</h4><ol class="steps"><li><h5>Kenali Hand Gesture AI</h5><p>Kamera dan model AI dipakai untuk mengenali gerakan tangan. Sementara itu, micro:bit menerima perintah untuk mengendalikan robot.</p></li><li><h5>Kenali model Teachable Machine</h5><p>Controller memakai model ini untuk mengenali gerakan tangan: <a href="https://teachablemachine.withgoogle.com/models/mZ_Qhc9ZT/" target="_blank" rel="noopener noreferrer">buka model ↗</a>. Ingin membuat modelmu sendiri? Baca <a href="#guide-teachable">panduan Teachable Machine</a>.</p></li><li><h5>Buka web controller</h5><p>Buka halaman web controller. Tautannya akan ditambahkan.</p></li><li><h5>Hubungkan micro:bit lewat Bluetooth</h5><p>Ikuti petunjuk koneksi pada controller, sama seperti pada <a href="#tutorial-bluetooth">Robot Bluetooth</a>.</p></li><li><h5>Aktifkan kamera</h5><p>Izinkan browser memakai kamera agar controller bisa melihat tanganmu.</p></li><li><h5>Coba gerakan tangan</h5><p>Tunjukkan tangan ke arah atas, bawah, kiri, atau kanan sesuai tabel gerakan.</p></li><li><h5>Amati prediksi dan respons robot</h5><p>Perhatikan hasil prediksi pada controller, lalu lihat apakah robot bergerak sesuai gerakanmu.</p></li></ol></section><section class="guide-block" id="hg-kode" aria-labelledby="hg-kode-title"><p class="block-label">SOURCE CODE</p><h4 id="hg-kode-title">Source Code</h4><p>Program micro:bit pada proyek ini <strong>sama dengan Robot Bluetooth</strong>. Kode lengkapnya ada di <a href="#bt-kode">bagian Source Code Robot Bluetooth</a>.</p><p>Yang berbeda bukan program dasar micro:bit, melainkan cara website menghasilkan perintah:</p><div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Proyek</th><th scope="col">Asal perintah</th></tr></thead><tbody><tr><th scope="row">Robot Bluetooth</th><td>Tombol D-pad</td></tr><tr><th scope="row">Hand Gesture AI</th><td>Hasil pengenalan gerakan tangan</td></tr></tbody></table></div><h5>Web Controller dan Model AI</h5><div class="asset-placeholder controller-placeholder"><strong>Web controller belum tersedia</strong><span>Tautan atau file web controller asli akan ditambahkan.</span></div><p class="note-left">Model yang dipakai controller: <a href="https://teachablemachine.withgoogle.com/models/mZ_Qhc9ZT/" target="_blank" rel="noopener noreferrer">teachablemachine.withgoogle.com/models/mZ_Qhc9ZT ↗</a></p></section><section class="guide-block" id="hg-video" aria-labelledby="hg-video-title"><p class="block-label">DEMONSTRATION VIDEO</p><h4 id="hg-video-title">Video Demonstrasi</h4><p>Tonton demonstrasi proyek ini di YouTube:</p><a class="button button-primary" href="https://youtu.be/k9xBGozoRjU?si=Us81jK_wQZPtwKte" target="_blank" rel="noopener noreferrer">Tonton video demonstrasi ↗</a></section><section class="guide-block" id="hg-tips" aria-labelledby="hg-tips-title"><p class="block-label">TIPS &amp; NOTES</p><h4 id="hg-tips-title">Tips dan Catatan</h4><ul class="check-list"><li>Pastikan tanganmu terlihat jelas oleh kamera.</li><li>Wiring fisik mengikuti dokumentasi asli proyek, yang akan dilengkapi.</li></ul></section></article>
+        <article class="detail-panel guide-article tutorial-article" id="tutorial-line-follower"><header class="guide-header"><p class="eyebrow">TUTORIAL PROYEK • SENSOR</p><h3>Line Follower</h3><p class="guide-lead">Robot yang mengikuti jalur atau garis pada track dengan bantuan sensor IR.</p><nav class="guide-toc" aria-label="Isi tutorial"><a href="#lf-pengenalan">Pengenalan</a><a href="#lf-hasil">Hasil Akhir</a><a href="#lf-komponen">Komponen</a><a href="#lf-cara-kerja">Cara Kerja</a><a href="#lf-langkah">Langkah</a><a href="#lf-kode">Source Code</a><a href="#lf-video">Video</a><a href="#lf-tips">Tips</a></nav></header><section class="guide-block" id="lf-pengenalan" aria-labelledby="lf-pengenalan-title"><p class="block-label">PROJECT INTRODUCTION</p><h4 id="lf-pengenalan-title">Pengenalan Proyek</h4><p><strong>Line Follower</strong> adalah robot yang dirancang untuk mengikuti jalur atau garis pada sebuah track.</p><p>Berbeda dari Robot Bluetooth dan Hand Gesture AI yang dikendalikan lewat website, Line Follower bergerak berdasarkan pembacaan sensor IR.</p></section><section class="guide-block" id="lf-hasil" aria-labelledby="lf-hasil-title"><p class="block-label">FINAL RESULT</p><h4 id="lf-hasil-title">Hasil Akhir</h4><p>Hasilnya adalah robot yang mengikuti jalur pada track berdasarkan pembacaan sensor IR.</p></section><section class="guide-block" id="lf-komponen" aria-labelledby="lf-komponen-title"><p class="block-label">COMPONENTS</p><h4 id="lf-komponen-title">Komponen yang Dibutuhkan</h4><p class="callout info"><strong>Komponen dasar:</strong> bentuk robot dan komponen dasarnya sama dengan tutorial Robot Dasar, jadi tidak ditulis ulang di sini. <a href="#tutorial-robot-dasar">Buka tutorial Robot Dasar →</a></p><h5>Komponen tambahan</h5><ul class="check-list"><li>2 sensor IR tambahan.</li><li>Track atau jalur untuk menguji robot.</li><li>Komponen untuk membantu kestabilan robot bersifat opsional dan belum ditentukan.</li></ul></section><section class="guide-block" id="lf-cara-kerja" aria-labelledby="lf-cara-kerja-title"><p class="block-label">HOW IT WORKS</p><h4 id="lf-cara-kerja-title">Cara Kerja</h4><ol class="plain-steps"><li>Sensor IR membaca kondisi jalur.</li><li>micro:bit menerima informasi dari sensor.</li><li>Program menentukan respons motor berdasarkan pembacaan sensor.</li><li>Motor menggerakkan robot untuk mengikuti jalur.</li></ol></section><section class="guide-block" id="lf-langkah" aria-labelledby="lf-langkah-title"><p class="block-label">STEP-BY-STEP</p><h4 id="lf-langkah-title">Tutorial Langkah demi Langkah</h4><ol class="steps"><li><h5>Kenali konsep Line Follower</h5><p>Robot mengikuti jalur dengan membaca kondisi jalur memakai sensor, lalu menyesuaikan gerak motornya.</p></li><li><h5>Bedakan dengan robot Bluetooth</h5><p>Robot Bluetooth dikendalikan manusia lewat website. Line Follower bergerak sendiri berdasarkan sensor.</p></li><li><h5>Kenali sensor IR tambahan</h5><p>Proyek ini memakai 2 sensor IR tambahan. Posisi pemasangannya akan dilengkapi sesuai dokumentasi asli.</p></li><li><h5>Kenali track</h5><p>Track adalah jalur yang dipakai untuk menguji robot. Bentuk dan ukuran track akan dilengkapi.</p></li><li><h5>Pahami program micro:bit</h5><p>Program membaca sensor dan mengatur motor. Penjelasan kode akan mengikuti kode asli pada bagian Source Code.</p></li><li><h5>Uji robot pada track</h5><p>Letakkan robot di track dan amati bagaimana robot mengikuti jalur.</p></li></ol></section><section class="guide-block" id="lf-kode" aria-labelledby="lf-kode-title"><p class="block-label">SOURCE CODE</p><h4 id="lf-kode-title">Source Code</h4><p>Informasi pin yang diketahui dari kode:</p><div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Bagian</th><th scope="col">Pin</th></tr></thead><tbody><tr><th scope="row">Sensor IR</th><td>P9 dan P11</td></tr><tr><th scope="row">Motor</th><td>P0, P1, P2, dan P3</td></tr></tbody></table></div><div class="code-card"><div class="code-head"><span>MakeCode Python • micro:bit</span><button class="copy-btn" type="button" data-copy-target="code-line-follower" disabled>Salin Kode</button></div><pre class="code-block"><code id="code-line-follower" class="is-placeholder"># Kode asli Line Follower akan ditambahkan di sini.</code></pre></div><p class="note-left">Kode asli belum diberikan. Bagian ini akan diisi dengan kode asli dari pemilik website.</p><p class="callout info"><strong>Catatan:</strong> informasi pin berasal dari kode dan belum menjelaskan jalur kabel fisik ke L298N Mini atau iObit. Wiring fisik mengikuti dokumentasi asli.</p></section><section class="guide-block" id="lf-video" aria-labelledby="lf-video-title"><p class="block-label">DEMONSTRATION VIDEO</p><h4 id="lf-video-title">Video Demonstrasi</h4><p class="placeholder-copy">Link video demonstrasi akan ditambahkan.</p></section><section class="guide-block" id="lf-tips" aria-labelledby="lf-tips-title"><p class="block-label">TIPS &amp; NOTES</p><h4 id="lf-tips-title">Tips dan Catatan</h4><ul class="check-list"><li>Detail sensor tambahan dan komponen stabilitas akan dilengkapi setelah dikonfirmasi.</li><li>Wiring fisik dan posisi sensor mengikuti dokumentasi asli proyek.</li></ul></section></article>
+        <article class="detail-panel guide-article tutorial-article" id="tutorial-transporter"><header class="guide-header"><p class="eyebrow">TUTORIAL PROYEK • GRIPPER</p><h3>Robot Transporter</h3><p class="guide-lead">Robot dengan gripper atau penjepit untuk mengambil dan memindahkan benda.</p><nav class="guide-toc" aria-label="Isi tutorial"><a href="#rt-pengenalan">Pengenalan</a><a href="#rt-hasil">Hasil Akhir</a><a href="#rt-komponen">Komponen</a><a href="#rt-cara-kerja">Cara Kerja</a><a href="#rt-langkah">Langkah</a><a href="#rt-kode">Source Code</a><a href="#rt-video">Video</a><a href="#rt-tips">Tips</a></nav></header><section class="guide-block" id="rt-pengenalan" aria-labelledby="rt-pengenalan-title"><p class="block-label">PROJECT INTRODUCTION</p><h4 id="rt-pengenalan-title">Pengenalan Proyek</h4><p><strong>Robot Transporter</strong> adalah robot yang dapat dipakai untuk mengambil dan memindahkan benda menggunakan mekanisme gripper atau penjepit.</p><p>Robot ini memakai basis yang serupa dengan Robot Bluetooth dan Hand Gesture AI, ditambah mekanisme servo untuk membantu mengambil dan menyimpan benda.</p></section><section class="guide-block" id="rt-hasil" aria-labelledby="rt-hasil-title"><p class="block-label">FINAL RESULT</p><h4 id="rt-hasil-title">Hasil Akhir</h4><p>Hasilnya adalah robot yang bisa berjalan serta mengambil dan memindahkan benda dengan gripper. Lihat demonstrasinya pada bagian Video Demonstrasi.</p></section><section class="guide-block" id="rt-komponen" aria-labelledby="rt-komponen-title"><p class="block-label">COMPONENTS</p><h4 id="rt-komponen-title">Komponen yang Dibutuhkan</h4><p class="callout info"><strong>Komponen dasar:</strong> bentuk robot dan komponen dasarnya sama dengan tutorial Robot Dasar, jadi tidak ditulis ulang di sini. <a href="#tutorial-robot-dasar">Buka tutorial Robot Dasar →</a></p><h5>Komponen tambahan</h5><ul class="check-list"><li>Servo motor untuk mekanisme gripper.</li></ul><p class="note-left">Jumlah dan spesifikasi servo belum diberikan.</p></section><section class="guide-block" id="rt-cara-kerja" aria-labelledby="rt-cara-kerja-title"><p class="block-label">HOW IT WORKS</p><h4 id="rt-cara-kerja-title">Cara Kerja</h4><ol class="plain-steps"><li>Pengguna membuka web controller.</li><li>Pengguna menghubungkan controller dengan micro:bit melalui Bluetooth.</li><li>Pengguna mengendalikan arah gerakan robot.</li><li>Pengguna memakai perintah servo untuk mengambil atau menyimpan benda.</li><li>Robot bergerak dan menjalankan perintah sesuai kontrol pengguna.</li></ol><h5>Perintah controller</h5><div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Perintah</th><th scope="col">Keterangan</th></tr></thead><tbody><tr><th scope="row"><code>up</code></th><td>Arah maju</td></tr><tr><th scope="row"><code>down</code></th><td>Arah mundur</td></tr><tr><th scope="row"><code>left</code></th><td>Arah kiri</td></tr><tr><th scope="row"><code>right</code></th><td>Arah kanan</td></tr><tr><th scope="row"><code>stop</code></th><td>Berhenti</td></tr><tr><th scope="row"><code>ambil</code> dan <code>simpan</code></th><td>Perintah servo untuk mengambil dan menyimpan benda</td></tr></tbody></table></div></section><section class="guide-block" id="rt-langkah" aria-labelledby="rt-langkah-title"><p class="block-label">STEP-BY-STEP</p><h4 id="rt-langkah-title">Tutorial Langkah demi Langkah</h4><ol class="steps"><li><h5>Kenali Robot Transporter</h5><p>Robot ini bisa berjalan seperti robot dasar, dan juga bisa mengambil serta memindahkan benda.</p></li><li><h5>Kenali mekanisme gripper</h5><p>Gripper adalah penjepit di bagian robot yang menggenggam benda. Detail bentuk dan perakitannya akan dilengkapi sesuai dokumentasi asli.</p></li><li><h5>Pahami fungsi servo</h5><p>Servo menggerakkan gripper untuk mengambil atau menyimpan benda.</p></li><li><h5>Buka web controller</h5><p>Buka controller khusus Robot Transporter. Tautannya akan ditambahkan.</p></li><li><h5>Hubungkan micro:bit</h5><p>Hubungkan controller dengan micro:bit lewat Bluetooth, sama seperti pada <a href="#tutorial-bluetooth">Robot Bluetooth</a>.</p></li><li><h5>Kendalikan arah robot</h5><p>Gunakan kontrol arah dan tombol stop untuk menggerakkan robot.</p></li><li><h5>Coba perintah ambil dan simpan</h5><p>Gunakan kontrol servo untuk perintah <code>ambil</code> dan <code>simpan</code>.</p></li><li><h5>Uji memindahkan benda</h5><p>Coba ambil sebuah benda, bawa ke tempat lain, lalu simpan. Amati apakah robot berhasil memindahkannya.</p></li></ol></section><section class="guide-block" id="rt-kode" aria-labelledby="rt-kode-title"><p class="block-label">SOURCE CODE</p><h4 id="rt-kode-title">Source Code</h4><p>Pin yang diketahui dari kode:</p><div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Bagian</th><th scope="col">Pin</th></tr></thead><tbody><tr><th scope="row">Motor</th><td>P0, P1, P2, dan P8</td></tr><tr><th scope="row">Servo</th><td>P6</td></tr></tbody></table></div><div class="code-card"><div class="code-head"><span>Program micro:bit</span><button class="copy-btn" type="button" data-copy-target="code-transporter" disabled>Salin Kode</button></div><pre class="code-block"><code id="code-transporter" class="is-placeholder"># Program micro:bit asli Robot Transporter akan ditambahkan di sini.</code></pre></div><p class="note-left">Kode asli belum diberikan. Bagian ini akan diisi dengan kode asli dari pemilik website.</p><p class="callout info"><strong>Catatan:</strong> informasi pin berasal dari kode. Jalur kabel fisik ke driver atau iObit mengikuti dokumentasi asli.</p><h5>Web Controller</h5><ul class="check-list"><li>Kontrol arah robot dan tombol stop.</li><li>Kontrol servo untuk perintah ambil dan simpan.</li><li>Koneksi Bluetooth dengan micro:bit.</li><li>Firebase Realtime Database dengan path <code>robot_control</code>.</li></ul><div class="asset-placeholder controller-placeholder"><strong>Web controller belum tersedia</strong><span>Tautan atau file web controller asli akan ditambahkan.</span></div><p class="callout"><strong>Penting:</strong> jangan menampilkan API key, password, atau informasi rahasia dari kode controller di website publik.</p></section><section class="guide-block" id="rt-video" aria-labelledby="rt-video-title"><p class="block-label">DEMONSTRATION VIDEO</p><h4 id="rt-video-title">Video Demonstrasi</h4><p>Tonton demonstrasi proyek ini di YouTube:</p><a class="button button-primary" href="https://youtu.be/Ms8OggSd8js?si=sHKii6iWBLQBwrR2" target="_blank" rel="noopener noreferrer">Tonton video demonstrasi ↗</a></section><section class="guide-block" id="rt-tips" aria-labelledby="rt-tips-title"><p class="block-label">TIPS &amp; NOTES</p><h4 id="rt-tips-title">Tips dan Catatan</h4><ul class="check-list"><li>Detail mekanisme penjepit dan wiring mengikuti dokumentasi asli proyek, yang akan dilengkapi.</li></ul></section></article>
+        <article class="detail-panel guide-article tutorial-article" id="tutorial-smart-parking"><header class="guide-header"><p class="eyebrow">TUTORIAL PROYEK • ESP32</p><h3>Smart Parking AI</h3><p class="guide-lead">Sistem parkir pintar dengan sensor, gerbang otomatis, dan data parkir di Firebase.</p><nav class="guide-toc" aria-label="Isi tutorial"><a href="#sp-pengenalan">Pengenalan</a><a href="#sp-hasil">Hasil Akhir</a><a href="#sp-komponen">Komponen</a><a href="#sp-cara-kerja">Cara Kerja</a><a href="#sp-langkah">Langkah</a><a href="#sp-kode">Source Code</a><a href="#sp-video">Video</a><a href="#sp-tips">Tips</a></nav></header><section class="guide-block" id="sp-pengenalan" aria-labelledby="sp-pengenalan-title"><p class="block-label">PROJECT INTRODUCTION</p><h4 id="sp-pengenalan-title">Pengenalan Proyek</h4><p><strong>Smart Parking AI</strong> adalah sistem parkir pintar yang memakai sensor untuk mendeteksi kondisi tempat parkir dan mengendalikan gerbang secara otomatis.</p><p>Sistem ini dapat memantau slot parkir, menghitung kendaraan masuk dan keluar, serta memberi informasi ketika tempat parkir penuh.</p><p>Proyek ini memakai ESP32 dan micro:bit dengan pembagian tugas yang berbeda.</p></section><section class="guide-block" id="sp-hasil" aria-labelledby="sp-hasil-title"><p class="block-label">FINAL RESULT</p><h4 id="sp-hasil-title">Hasil Akhir</h4><p>Sistem ini dapat:</p><ul class="check-list"><li>Memantau slot parkir.</li><li>Menghitung kendaraan masuk dan keluar.</li><li>Mengendalikan Gate OUT.</li><li>Menampilkan status parkir.</li><li>Memberi informasi ketika parkir penuh.</li></ul></section><section class="guide-block" id="sp-komponen" aria-labelledby="sp-komponen-title"><p class="block-label">COMPONENTS</p><h4 id="sp-komponen-title">Komponen yang Dibutuhkan</h4><ul class="check-list"><li>ESP32</li><li>ESP board</li><li>Breadboard</li><li>Jumper cable</li><li>Servo motor × 2</li><li>Sensor IR × 3</li><li>micro:bit</li><li>iObit</li></ul></section><section class="guide-block" id="sp-cara-kerja" aria-labelledby="sp-cara-kerja-title"><p class="block-label">HOW IT WORKS</p><h4 id="sp-cara-kerja-title">Cara Kerja</h4><p>Tugas sistem dibagi seperti ini:</p><div class="type-block"><h5>Gate IN</h5><p>Dikendalikan oleh micro:bit yang terpisah, bukan oleh kode ESP32.</p></div><div class="type-block"><h5>Gate OUT</h5><p>Dikendalikan oleh ESP32 dengan sensor IR dan servo. Saat sensor mendeteksi kendaraan sesuai kondisi program, gerbang keluar bergerak.</p></div><div class="type-block"><h5>Slot Parkir A dan B</h5><p>ESP32 membaca dua sensor IR untuk memeriksa kondisi slot. Data slot dikirim ke Firebase Realtime Database.</p></div><div class="type-block"><h5>Firebase</h5><p>Menyimpan data parkir dan membantu website menampilkan slot kosong dan terisi. Firebase juga mendukung informasi jumlah kendaraan masuk dan keluar serta status parkir penuh.</p></div></section><section class="guide-block" id="sp-langkah" aria-labelledby="sp-langkah-title"><p class="block-label">STEP-BY-STEP</p><h4 id="sp-langkah-title">Tutorial Langkah demi Langkah</h4><ol class="steps"><li><h5>Kenali sistem Smart Parking AI</h5><p>Sistem memantau parkir, mengendalikan gerbang, dan mengirim data ke website.</p></li><li><h5>Kenali komponen</h5><p>Lihat daftar komponen di atas dan pahami peran masing-masing.</p></li><li><h5>Pahami pembagian tugas ESP32 dan micro:bit</h5><p>micro:bit terpisah mengendalikan Gate IN. ESP32 mengurus Gate OUT, sensor slot, dan pengiriman data.</p></li><li><h5>Pahami fungsi Gate OUT</h5><p>Sensor IR mendeteksi kendaraan, lalu servo membuka gerbang sesuai kondisi program.</p></li><li><h5>Pahami fungsi sensor Slot A dan Slot B</h5><p>Dua sensor IR memeriksa apakah slot kosong atau terisi.</p></li><li><h5>Kenali Firebase Realtime Database</h5><p>Firebase adalah basis data online. Di sini, ESP32 mengirim data parkir ke Firebase agar bisa ditampilkan di website.</p></li><li><h5>Pahami program ESP32</h5><p>Penjelasan sederhana kode ada di bagian Source Code. Kode lengkap akan mengikuti kode asli.</p></li><li><h5>Uji deteksi kendaraan dan slot</h5><p>Uji apakah sensor mendeteksi kendaraan dan apakah Gate OUT serta status Slot A dan B berubah sesuai kondisi program.</p></li><li><h5>Uji tampilan data pada website</h5><p>Periksa apakah website menampilkan slot kosong dan terisi, jumlah kendaraan, dan status parkir penuh.</p></li></ol><p class="callout info"><strong>Catatan:</strong> langkah perakitan dan wiring akan dilengkapi sesuai dokumentasi asli. Koneksi pin dan posisi komponen belum diberikan.</p></section><section class="guide-block" id="sp-kode" aria-labelledby="sp-kode-title"><p class="block-label">SOURCE CODE</p><h4 id="sp-kode-title">Source Code</h4><p>Kode ESP32 ditulis dengan <strong>C++ untuk lingkungan Arduino</strong>. Informasi dari kodenya:</p><h5>Library yang dipakai</h5><ul class="check-list"><li><code>WiFi.h</code></li><li><code>WiFiClientSecure.h</code></li><li><code>HTTPClient.h</code></li><li><code>ESP32Servo.h</code></li></ul><h5>Pin yang dipakai</h5><div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Bagian</th><th scope="col">Pin</th></tr></thead><tbody><tr><th scope="row">Gate OUT IR</th><td>GPIO33</td></tr><tr><th scope="row">Slot A IR</th><td>GPIO34</td></tr><tr><th scope="row">Slot B IR</th><td>GPIO35</td></tr><tr><th scope="row">Sinyal servo</th><td>GPIO27</td></tr></tbody></table></div><h5>Pengaturan program</h5><div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Pengaturan</th><th scope="col">Nilai</th></tr></thead><tbody><tr><th scope="row">Sudut servo tutup</th><td>0°</td></tr><tr><th scope="row">Sudut servo buka</th><td>90°</td></tr><tr><th scope="row">Durasi gerbang terbuka</th><td>4 detik</td></tr><tr><th scope="row">Debounce Gate OUT</th><td>2 detik</td></tr><tr><th scope="row">Debounce slot</th><td>1,5 detik</td></tr><tr><th scope="row">Heartbeat</th><td>30 detik</td></tr><tr><th scope="row">Percobaan ulang Wi-Fi</th><td>10 detik</td></tr></tbody></table></div><p class="note-left"><em>Debounce</em> adalah jeda kecil agar sensor tidak membaca perubahan yang salah akibat gangguan sesaat.</p><p class="callout info"><strong>Catatan:</strong> Gate IN ditangani oleh micro:bit terpisah. ESP32 memakai HTTP PATCH ke <code>/parking.json</code> agar data <code>gateIn</code> yang dikelola micro:bit tidak tertimpa.</p><div class="code-card"><div class="code-head"><span>C++ • Arduino (ESP32)</span><button class="copy-btn" type="button" data-copy-target="code-smart-parking" disabled>Salin Kode</button></div><pre class="code-block"><code id="code-smart-parking" class="is-placeholder">// Kode asli ESP32 Smart Parking AI akan ditambahkan di sini.</code></pre></div><p class="note-left">Kode asli belum diberikan. Bagian ini akan diisi dengan kode asli dari pemilik website.</p><p class="callout"><strong>Penting:</strong> jangan pernah mempublikasikan nama Wi-Fi, password, API key, token, atau credential pribadi. Pada kode yang ditampilkan, bagian rahasia diganti placeholder seperti <code>YOUR_WIFI_NAME</code> dan <code>YOUR_WIFI_PASSWORD</code>.</p></section><section class="guide-block" id="sp-video" aria-labelledby="sp-video-title"><p class="block-label">DEMONSTRATION VIDEO</p><h4 id="sp-video-title">Video Demonstrasi</h4><p class="placeholder-copy">Link video demonstrasi akan ditambahkan.</p></section><section class="guide-block" id="sp-tips" aria-labelledby="sp-tips-title"><p class="block-label">TIPS &amp; NOTES</p><h4 id="sp-tips-title">Tips dan Catatan</h4><ul class="check-list"><li>Simpan nama Wi-Fi, password, dan credential Firebase milikmu sendiri. Jangan dibagikan atau dipublikasikan.</li><li>Wiring dan posisi komponen mengikuti dokumentasi asli proyek, yang akan dilengkapi.</li></ul></section></article>
+      </div>
+    </section>
+
+    <section class="section" id="guides">
+      <div class="section-heading">
+        <p class="eyebrow">LEARNING GUIDES</p>
+        <h2>Panduan Belajar</h2>
+        <p>Panduan praktis untuk membantumu membuat dan mempublikasikan proyek.</p>
+      </div>
+      <div class="card-grid guide-grid">
+        <article class="guide-card"><div class="guide-icon">✦</div><h3>How to Prompt AI</h3><p>Belajar menyusun prompt yang jelas, lengkap, dan mudah dipahami AI.</p><a href="#guide-prompt">Buka panduan →</a></article>
+        <article class="guide-card"><div class="guide-icon">◉</div><h3>Getting Started with Teachable Machine</h3><p>Belajar membuat model AI sederhana dengan Image, Audio, dan Pose.</p><a href="#guide-teachable">Buka panduan →</a></article>
+        <article class="guide-card"><div class="guide-icon">⌘</div><h3>How to Upload Your Website to GitHub</h3><p>Belajar menyimpan dan memperbarui file website di GitHub.</p><a href="#guide-github">Buka panduan →</a></article>
+        <article class="guide-card"><div class="guide-icon">▲</div><h3>How to Deploy Your Website with Vercel</h3><p>Belajar mempublikasikan website agar bisa dibuka secara online.</p><a href="#guide-vercel">Buka panduan →</a></article>
+      </div>
+
+      <div class="guide-details">
+        <article class="detail-panel" id="guide-prompt"><h3>How to Prompt AI</h3><p class="placeholder-copy">Panduan langkah demi langkah, template prompt, dan contoh yang sudah diisi akan ditambahkan.</p></article>
+        <!-- =====================================================================
+             PANDUAN 2: TEACHABLE MACHINE
+             ===================================================================== -->
+        <article class="detail-panel guide-article" id="guide-teachable">
+          <header class="guide-header">
+            <p class="eyebrow">PANDUAN BELAJAR • AI</p>
+            <h3>Getting Started with Teachable Machine</h3>
+            <p class="guide-lead">Belajar membuat model AI buatanmu sendiri tanpa coding, lewat Image, Audio, atau Pose Project. Kamu tidak harus membuat robot. Mulailah dari ide apa pun yang ingin kamu coba.</p>
+            <nav class="guide-toc" aria-label="Isi panduan Teachable Machine">
+              <a href="#tm-hasil">Hasil Akhir</a>
+              <a href="#tm-pengenalan">Pengenalan</a>
+              <a href="#tm-kebutuhan">Yang Kamu Butuhkan</a>
+              <a href="#tm-langkah">Langkah demi Langkah</a>
+              <a href="#tm-tips">Tips &amp; Masalah Umum</a>
+            </nav>
+          </header>
+
+          <!-- 1. HASIL AKHIR (di paling atas) -->
+          <section class="guide-block" id="tm-hasil" aria-labelledby="tm-hasil-title">
+            <p class="block-label">FINAL RESULT</p>
+            <h4 id="tm-hasil-title">Hasil Akhir</h4>
+            <div class="result-box single">
+              <div class="result-text">
+                <p>Setelah mengikuti panduan ini, kamu akan punya <strong>model AI sendiri</strong> yang bisa diuji langsung dan dibagikan lewat tautan.</p>
+                <p>Contohnya adalah <strong>Image Project</strong> buatan pemilik simplerobotic yang dibuat dengan Teachable Machine. Contoh ini hanya mewakili Image Project, bukan Audio atau Pose.</p>
+                <a class="button button-primary" href="https://teachablemachine.withgoogle.com/models/Ut3jhP_LQ/" target="_blank" rel="noopener noreferrer">Buka contoh model ↗</a>
+                <p class="note-left">Tautan ini dibuka di tab baru, pada situs resmi Teachable Machine.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- 2. PENGENALAN -->
+          <section class="guide-block" id="tm-pengenalan" aria-labelledby="tm-pengenalan-title">
+            <p class="block-label">INTRODUCTION</p>
+            <h4 id="tm-pengenalan-title">Pengenalan</h4>
+            <p><strong>Teachable Machine</strong> adalah alat gratis berbasis web dari Google. Dengan alat ini, kamu bisa mengajari komputer mengenali gambar, suara, atau gerakan tubuh hanya dengan memberi contoh. Kamu tidak perlu menulis kode.</p>
+            <p>Alat ini berguna untuk memahami dasar kecerdasan buatan (AI), membuat tugas sekolah, atau menjadi otak sederhana untuk proyek buatanmu sendiri, termasuk proyek robot jika kamu mau.</p>
+
+            <h5>Istilah penting</h5>
+            <dl class="terms">
+              <dt>Model</dt><dd>Hasil belajar komputer. Model inilah yang nantinya menebak apa yang dilihat atau didengar.</dd>
+              <dt>Class (kelas)</dt><dd>Kategori yang ingin dikenali, misalnya "Buku" dan "Botol".</dd>
+              <dt>Sample (contoh)</dt><dd>Gambar, suara, atau pose yang kamu berikan sebagai bahan belajar untuk tiap kelas.</dd>
+              <dt>Train (melatih)</dt><dd>Proses komputer belajar dari semua contoh yang kamu kumpulkan.</dd>
+            </dl>
+
+            <h5>Tiga jenis project</h5>
+            <div class="table-wrap">
+              <table class="compare">
+                <thead><tr><th scope="col">Jenis</th><th scope="col">Yang dikenali</th><th scope="col">Bahan contoh</th><th scope="col">Contoh latihan</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Image Project</th><td>Gambar atau objek</td><td>Webcam atau file gambar</td><td>Membedakan beberapa benda di mejamu</td></tr>
+                  <tr><th scope="row">Audio Project</th><td>Suara</td><td>Mikrofon atau file audio</td><td>Membedakan tepuk tangan dan suara lain</td></tr>
+                  <tr><th scope="row">Pose Project</th><td>Posisi tubuh</td><td>Webcam atau file gambar</td><td>Membedakan tangan terangkat dan berdiri biasa</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="callout info"><strong>Ingat:</strong> kamu bebas memilih ide sendiri. Panduan ini tidak mengharuskanmu membuat robot.</p>
+          </section>
+
+          <!-- 3. YANG KAMU BUTUHKAN -->
+          <section class="guide-block" id="tm-kebutuhan" aria-labelledby="tm-kebutuhan-title">
+            <p class="block-label">WHAT YOU NEED</p>
+            <h4 id="tm-kebutuhan-title">Yang Kamu Butuhkan</h4>
+            <ul class="check-list">
+              <li>Komputer atau laptop dengan browser modern, misalnya Google Chrome, dan koneksi internet.</li>
+              <li>Webcam, untuk Image Project dan Pose Project. Kamu juga bisa memakai file gambar.</li>
+              <li>Mikrofon, untuk Audio Project.</li>
+              <li>Ide sederhana: apa saja yang ingin dikenali? Mulailah dengan 2 atau 3 kelas.</li>
+              <li><em>Opsional:</em> akun Google, jika kamu ingin menyimpan project ke Google Drive.</li>
+            </ul>
+          </section>
+
+          <!-- 4. LANGKAH DEMI LANGKAH -->
+          <section class="guide-block" id="tm-langkah" aria-labelledby="tm-langkah-title">
+            <p class="block-label">STEP-BY-STEP</p>
+            <h4 id="tm-langkah-title">Tutorial Langkah demi Langkah</h4>
+            <p class="note-left">Tampilan situs bisa berubah sewaktu-waktu, sehingga nama tombol mungkin sedikit berbeda dari yang tertulis di sini.</p>
+            <ol class="steps">
+              <li>
+                <h5>Buka Teachable Machine</h5>
+                <p>Buka <a href="https://teachablemachine.withgoogle.com/" target="_blank" rel="noopener noreferrer">teachablemachine.withgoogle.com</a>, lalu klik tombol <strong>Get Started</strong>.</p>
+              </li>
+              <li>
+                <h5>Pilih jenis project</h5>
+                <p>Pilih salah satu: <strong>Image Project</strong>, <strong>Audio Project</strong>, atau <strong>Pose Project</strong>. Lalu ikuti langkah 3 sesuai pilihanmu.</p>
+              </li>
+              <li>
+                <h5>Buat kelas dan kumpulkan contoh</h5>
+                <p>Bagian ini berbeda untuk tiap jenis project. Ikuti hanya bagian yang kamu pilih.</p>
+
+                <div class="type-block" id="tm-image">
+                  <h5>Image Project: mengenali objek</h5>
+                  <ol class="sub-steps">
+                    <li>Jika diminta memilih jenis model, pilih <strong>Standard image model</strong>, yang cocok untuk pemula.</li>
+                    <li>Ganti nama <strong>Class 1</strong> dengan nama objek pertamamu, misalnya "Buku". Klik <strong>Add a class</strong> untuk menambah kelas lain, misalnya "Botol".</li>
+                    <li>Di tiap kelas, klik <strong>Webcam</strong>, lalu tekan dan tahan <strong>Hold to Record</strong> sambil menunjukkan objek ke kamera. Kamu juga bisa memilih <strong>Upload</strong> untuk memakai file gambar.</li>
+                    <li>Ubah jarak, sudut, dan posisi objek selagi merekam supaya contohnya bervariasi.</li>
+                  </ol>
+                </div>
+
+                <div class="type-block" id="tm-audio">
+                  <h5>Audio Project: mengenali suara</h5>
+                  <ol class="sub-steps">
+                    <li>Kelas pertama bernama <strong>Background Noise</strong>. Kelas ini wajib ada dan dipakai untuk mengenali suasana tanpa suara target. Klik <strong>Mic</strong>, izinkan akses mikrofon, lalu rekam suasana ruangan yang tenang.</li>
+                    <li>Buat kelas baru, misalnya "Tepuk Tangan". Klik <strong>Mic</strong>, lalu rekam suaranya beberapa kali. Contoh suara berdurasi singkat, sekitar 1 detik.</li>
+                    <li>Tambahkan kelas suara lain, misalnya "Suara Lain", agar komputer bisa membedakannya dari tepuk tangan.</li>
+                  </ol>
+                  <p class="callout info">Jumlah dan durasi minimum rekaman bisa berubah. Ikuti petunjuk yang tampil di layar Teachable Machine.</p>
+                </div>
+
+                <div class="type-block" id="tm-pose">
+                  <h5>Pose Project: mengenali posisi tubuh</h5>
+                  <ol class="sub-steps">
+                    <li>Teachable Machine mengenali pose lewat titik-titik tubuh seperti bahu dan siku. Berdirilah di depan webcam dengan jarak yang membuat bagian tubuhmu terlihat jelas.</li>
+                    <li>Ganti nama <strong>Class 1</strong> dengan nama pose pertama, misalnya "Tangan Terangkat". Tambahkan kelas lain, misalnya "Berdiri Biasa".</li>
+                    <li>Di tiap kelas, klik <strong>Webcam</strong>, lalu tekan dan tahan <strong>Hold to Record</strong> sambil melakukan pose tersebut. Gerakkan badanmu sedikit agar contohnya bervariasi.</li>
+                  </ol>
+                </div>
+              </li>
+              <li>
+                <h5>Latih model</h5>
+                <p>Klik <strong>Train Model</strong>. Tunggu sampai selesai dan jangan menutup tab saat proses berjalan.</p>
+              </li>
+              <li>
+                <h5>Uji dan perbaiki model</h5>
+                <p>Di panel <strong>Preview</strong>, tunjukkan objek, suara, atau pose ke input yang kamu pilih. Teachable Machine menampilkan tebakan dalam bentuk persentase untuk tiap kelas.</p>
+                <p>Jika tebakan sering salah, tambahkan contoh yang lebih bervariasi, samakan jumlah contoh antar kelas, lalu klik <strong>Train Model</strong> lagi.</p>
+              </li>
+              <li>
+                <h5>Ekspor atau bagikan model</h5>
+                <p>Klik <strong>Export Model</strong>. Di sana tersedia beberapa format, misalnya <strong>Tensorflow.js</strong>. Pada Tensorflow.js kamu bisa memilih mengunggah modelmu untuk mendapatkan tautan yang bisa dibagikan, atau mengunduh filenya.</p>
+                <p>Salin tautan yang muncul, lalu tempelkan di tempat kamu ingin membagikannya.</p>
+              </li>
+            </ol>
+          </section>
+
+          <!-- 5. TIPS & TROUBLESHOOTING -->
+          <section class="guide-block" id="tm-tips" aria-labelledby="tm-tips-title">
+            <p class="block-label">TIPS &amp; TROUBLESHOOTING</p>
+            <h4 id="tm-tips-title">Tips &amp; Masalah Umum</h4>
+            <div class="faq">
+              <details><summary>Kamera atau mikrofon tidak berfungsi</summary><p>Klik ikon gembok di sebelah alamat situs, izinkan akses kamera atau mikrofon, lalu muat ulang halaman. Tutup aplikasi lain yang sedang memakai kamera atau mikrofon.</p></details>
+              <details><summary>Model sering salah menebak</summary><p>Tambahkan contoh dengan variasi jarak, sudut, cahaya, dan latar belakang. Usahakan jumlah contoh tiap kelas kurang lebih sama, lalu latih ulang model.</p></details>
+              <details><summary>Dua kelas sering tertukar</summary><p>Kelas mungkin terlalu mirip. Pilih objek, suara, atau pose yang lebih berbeda, atau tambahkan lebih banyak contoh yang menonjolkan perbedaannya.</p></details>
+              <details><summary>Hasil Audio Project tidak stabil</summary><p>Rekam contoh di ruangan yang sama dengan tempat kamu menguji. Pastikan <em>Background Noise</em> benar-benar mewakili suasana sekitarmu, lalu rekam ulang bila perlu.</p></details>
+              <details><summary>Tautan model tidak bisa dibuka</summary><p>Pastikan kamu sudah mengunggah model lewat <strong>Export Model</strong> dan menunggu sampai tautan muncul. Salin tautannya secara lengkap.</p></details>
+              <details><summary>Project hilang saat tab ditutup</summary><p>Sebaiknya simpan project lewat menu di Teachable Machine (misalnya ke Google Drive atau sebagai file) sebelum menutup tab.</p></details>
+            </div>
+            <p class="callout"><strong>Tips:</strong> mulai dari 2 kelas yang sangat berbeda. Setelah berhasil, baru tambahkan kelas lain.</p>
+            <h5>Tautan resmi</h5>
+            <ul class="link-list">
+              <li><a href="https://teachablemachine.withgoogle.com/" target="_blank" rel="noopener noreferrer">Teachable Machine ↗</a></li>
+            </ul>
+          </section>
+        </article>
+
+        <!-- =====================================================================
+             PANDUAN 3: GITHUB
+             ===================================================================== -->
+        <article class="detail-panel guide-article" id="guide-github">
+          <header class="guide-header">
+            <p class="eyebrow">PANDUAN BELAJAR • WEBSITE</p>
+            <h3>How to Upload Your Website to GitHub</h3>
+            <p class="guide-lead">Simpan file websitemu di GitHub lewat tampilan website-nya. Tidak perlu perintah Git yang rumit.</p>
+            <nav class="guide-toc" aria-label="Isi panduan GitHub">
+              <a href="#gh-hasil">Hasil Akhir</a>
+              <a href="#gh-pengenalan">Pengenalan</a>
+              <a href="#gh-kebutuhan">Yang Kamu Butuhkan</a>
+              <a href="#gh-langkah">Langkah demi Langkah</a>
+              <a href="#gh-tips">Tips &amp; Masalah Umum</a>
+            </nav>
+          </header>
+
+          <section class="guide-block" id="gh-hasil" aria-labelledby="gh-hasil-title">
+            <p class="block-label">FINAL RESULT</p>
+            <h4 id="gh-hasil-title">Hasil Akhir</h4>
+            <div class="result-box single">
+              <div class="result-text">
+                <p>Di akhir panduan ini, websitemu tersimpan di sebuah <strong>repository</strong> GitHub yang berisi <code>index.html</code>, <code>style.css</code>, <code>script.js</code>, dan folder <code>assets</code>.</p>
+                <p>Tanda bahwa kamu berhasil:</p>
+                <ul class="check-list">
+                  <li>Halaman repository menampilkan <code>index.html</code>, <code>style.css</code>, <code>script.js</code>, dan folder <code>assets</code>.</li>
+                  <li>Saat kamu mengklik <code>index.html</code>, isinya sama dengan file di komputermu.</li>
+                </ul>
+              </div>
+            </div>
+            <!-- Jika ada repository contoh publik, tambahkan tombol tautan di bagian Hasil Akhir ini. -->
+          </section>
+
+          <section class="guide-block" id="gh-pengenalan" aria-labelledby="gh-pengenalan-title">
+            <p class="block-label">INTRODUCTION</p>
+            <h4 id="gh-pengenalan-title">Pengenalan</h4>
+            <p><strong>GitHub</strong> adalah situs untuk menyimpan file proyek secara online. Setiap perubahan tercatat, sehingga kamu punya cadangan dan bisa melihat riwayatnya.</p>
+            <dl class="terms">
+              <dt>Repository (repo)</dt><dd>"Folder proyek" di GitHub. Semua file websitemu disimpan di dalamnya.</dd>
+              <dt>Commit</dt><dd>Tindakan menyimpan perubahan, lengkap dengan catatan singkat tentang apa yang berubah.</dd>
+              <dt>Public / Private</dt><dd>Public bisa dilihat siapa saja. Private hanya bisa dilihat olehmu dan orang yang kamu beri akses.</dd>
+            </dl>
+            <p>GitHub berguna untuk menyimpan website, memantau perubahan, dan menjadi sumber file saat websitemu dipublikasikan lewat layanan seperti Vercel.</p>
+          </section>
+
+          <section class="guide-block" id="gh-kebutuhan" aria-labelledby="gh-kebutuhan-title">
+            <p class="block-label">WHAT YOU NEED</p>
+            <h4 id="gh-kebutuhan-title">Yang Kamu Butuhkan</h4>
+            <ul class="check-list">
+              <li>Alamat email aktif untuk membuat akun GitHub.</li>
+              <li>File website yang siap diunggah, dengan struktur seperti ini:</li>
+            </ul>
+            <pre class="code-block" aria-label="Contoh struktur file website"><code>simplerobotic/
+├── index.html
+├── style.css
+├── script.js
+└── assets/</code></pre>
+            <p class="note-left">Kamu tidak perlu memasang Git atau aplikasi tambahan. Cukup browser.</p>
+          </section>
+
+          <section class="guide-block" id="gh-langkah" aria-labelledby="gh-langkah-title">
+            <p class="block-label">STEP-BY-STEP</p>
+            <h4 id="gh-langkah-title">Tutorial Langkah demi Langkah</h4>
+            <p class="note-left">Tampilan GitHub bisa berubah sewaktu-waktu, sehingga nama tombol mungkin sedikit berbeda dari yang tertulis di sini.</p>
+            <ol class="steps">
+              <li>
+                <h5>Buat akun GitHub (jika belum punya)</h5>
+                <p>Buka <a href="https://github.com/" target="_blank" rel="noopener noreferrer">github.com</a>, klik <strong>Sign up</strong>, lalu ikuti petunjuk di layar. Jika sudah punya akun, langsung masuk dengan <strong>Sign in</strong>.</p>
+              </li>
+              <li>
+                <h5>Siapkan file website</h5>
+                <p>Pastikan <code>index.html</code> berada langsung di folder utama proyek, bukan di dalam folder lain. Jika file masih berbentuk ZIP, ekstrak dulu.</p>
+              </li>
+              <li>
+                <h5>Buat repository baru</h5>
+                <p>Klik tombol <strong>+</strong> di pojok kanan atas, lalu pilih <strong>New repository</strong>.</p>
+              </li>
+              <li>
+                <h5>Isi formulir repository</h5>
+                <p>Isi <strong>Repository name</strong>, misalnya <code>simplerobotic</code>. Gunakan huruf kecil tanpa spasi. Pilih <strong>Public</strong> bila boleh dilihat orang lain, lalu klik <strong>Create repository</strong>.</p>
+              </li>
+              <li>
+                <h5>Pilih cara upload file</h5>
+                <p>Di repository yang masih kosong, klik tautan <strong>uploading an existing file</strong>. Jika tautan itu tidak ada, klik <strong>Add file</strong>, lalu pilih <strong>Upload files</strong>.</p>
+              </li>
+              <li>
+                <h5>Seret file ke halaman upload</h5>
+                <p>Pilih <code>index.html</code>, <code>style.css</code>, <code>script.js</code>, dan folder <code>assets</code> dari komputermu. Seret semuanya ke halaman upload dan tunggu sampai selesai. Unggah <em>isi</em> folder proyek, bukan file ZIP-nya.</p>
+              </li>
+              <li>
+                <h5>Simpan dengan Commit changes</h5>
+                <p>Tulis catatan singkat, misalnya "Upload website pertama". Biarkan pilihan <strong>Commit directly to the main branch</strong> tetap terpilih, lalu klik <strong>Commit changes</strong>.</p>
+              </li>
+              <li>
+                <h5>Periksa hasilnya</h5>
+                <p>Setelah halaman repository muncul, pastikan <code>index.html</code>, <code>style.css</code>, <code>script.js</code>, dan folder <code>assets</code> terlihat di daftar file. Klik salah satu file untuk memastikan isinya benar.</p>
+              </li>
+              <li>
+                <h5>Perbarui file saat ada perubahan</h5>
+                <p><strong>Untuk perubahan kecil:</strong> klik nama file, klik ikon pensil (edit), ubah isinya, lalu klik <strong>Commit changes</strong>.</p>
+                <p><strong>Untuk mengganti seluruh file:</strong> klik <strong>Add file → Upload files</strong>, unggah file dengan nama yang sama, lalu klik <strong>Commit changes</strong>.</p>
+              </li>
+            </ol>
+          </section>
+
+          <section class="guide-block" id="gh-tips" aria-labelledby="gh-tips-title">
+            <p class="block-label">TIPS &amp; TROUBLESHOOTING</p>
+            <h4 id="gh-tips-title">Tips &amp; Masalah Umum</h4>
+            <div class="faq">
+              <details><summary><code>index.html</code> ada di dalam folder lain</summary><p>Jika kamu mengunggah folder induknya, <code>index.html</code> berada satu tingkat lebih dalam. Unggah isi folder proyek agar <code>index.html</code> ada di tampilan paling awal repository.</p></details>
+              <details><summary>Saya mengunggah file ZIP</summary><p>GitHub tidak mengekstrak ZIP otomatis. Ekstrak dulu di komputermu, lalu unggah file dan foldernya.</p></details>
+              <details><summary>Gambar atau CSS tidak muncul nanti di website</summary><p>Periksa penulisan nama file dan folder, termasuk huruf besar dan kecil. <code>Style.css</code> dan <code>style.css</code> dianggap berbeda.</p></details>
+              <details><summary>Folder kosong tidak ikut terunggah</summary><p>GitHub tidak menyimpan folder yang kosong. Pastikan setiap folder berisi minimal satu file.</p></details>
+              <details><summary>Upload gagal atau berhenti</summary><p>Ada batas jumlah dan ukuran file untuk upload lewat browser. Coba unggah dalam beberapa tahap, atau perkecil ukuran gambar. Cek batas terbaru di dokumentasi resmi GitHub.</p></details>
+              <details><summary>Perubahan tidak terlihat</summary><p>Pastikan kamu sudah mengklik <strong>Commit changes</strong>. Tanpa langkah itu, perubahan belum tersimpan.</p></details>
+            </div>
+            <p class="callout"><strong>Penting:</strong> repository <em>Public</em> bisa dilihat siapa saja. Jangan pernah mengunggah password, token, atau kunci rahasia ke dalamnya.</p>
+            <h5>Tautan resmi</h5>
+            <ul class="link-list">
+              <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+              <li><a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository" target="_blank" rel="noopener noreferrer">Dokumentasi resmi: membuat repository baru ↗</a></li>
+            </ul>
+          </section>
+        </article>
+
+        <!-- =====================================================================
+             PANDUAN 4: VERCEL
+             ===================================================================== -->
+        <article class="detail-panel guide-article" id="guide-vercel">
+          <header class="guide-header">
+            <p class="eyebrow">PANDUAN BELAJAR • WEBSITE</p>
+            <h3>How to Deploy Your Website with Vercel</h3>
+            <p class="guide-lead">Publikasikan websitemu agar bisa dibuka siapa saja lewat internet, menggunakan Vercel dan repository GitHub.</p>
+            <nav class="guide-toc" aria-label="Isi panduan Vercel">
+              <a href="#vc-hasil">Hasil Akhir</a>
+              <a href="#vc-pengenalan">Pengenalan</a>
+              <a href="#vc-kebutuhan">Yang Kamu Butuhkan</a>
+              <a href="#vc-langkah">Langkah demi Langkah</a>
+              <a href="#vc-tips">Tips &amp; Masalah Umum</a>
+            </nav>
+          </header>
+
+          <section class="guide-block" id="vc-hasil" aria-labelledby="vc-hasil-title">
+            <p class="block-label">FINAL RESULT</p>
+            <h4 id="vc-hasil-title">Hasil Akhir</h4>
+            <div class="result-box single">
+              <div class="result-text">
+                <p>Di akhir panduan ini, websitemu sudah <strong>online</strong> dan punya alamat publik yang bisa kamu bagikan.</p>
+                <p>Tanda bahwa kamu berhasil:</p>
+                <ul class="check-list">
+                  <li>Vercel menampilkan layar sukses beserta alamat websitemu, biasanya berakhiran <code>.vercel.app</code>.</li>
+                  <li>Saat alamat itu dibuka di browser, websitemu tampil seperti di komputermu.</li>
+                </ul>
+              </div>
+            </div>
+            <!-- Jika ada website contoh publik, tambahkan tombol tautan di sini. -->
+          </section>
+
+          <section class="guide-block" id="vc-pengenalan" aria-labelledby="vc-pengenalan-title">
+            <p class="block-label">INTRODUCTION</p>
+            <h4 id="vc-pengenalan-title">Pengenalan</h4>
+            <p><strong>Vercel</strong> adalah layanan untuk mempublikasikan website agar bisa diakses lewat internet.</p>
+            <dl class="terms">
+              <dt>Deployment</dt><dd>Proses membuat websitemu tampil online. Setiap kali ada versi baru, Vercel membuat deployment baru.</dd>
+            </dl>
+            <p>GitHub dan Vercel saling melengkapi: GitHub menyimpan file websitemu, sedangkan Vercel mengambil file itu lalu menayangkannya. Setelah repository terhubung, perubahan yang kamu simpan di GitHub dapat memicu deployment otomatis, jadi kamu tidak perlu mengunggah ulang secara manual.</p>
+            <p class="callout info">Websitemu memakai HTML, CSS, dan JavaScript biasa. Kamu tidak memerlukan framework apa pun.</p>
+          </section>
+
+          <section class="guide-block" id="vc-kebutuhan" aria-labelledby="vc-kebutuhan-title">
+            <p class="block-label">WHAT YOU NEED</p>
+            <h4 id="vc-kebutuhan-title">Yang Kamu Butuhkan</h4>
+            <ul class="check-list">
+              <li>Akun GitHub.</li>
+              <li>Repository berisi websitemu, dengan <code>index.html</code> di folder utama. Belum punya? Ikuti panduan "How to Upload Your Website to GitHub" terlebih dahulu.</li>
+              <li>Akun Vercel, yang bisa dibuat dengan akun GitHub-mu pada langkah 1.</li>
+            </ul>
+          </section>
+
+          <section class="guide-block" id="vc-langkah" aria-labelledby="vc-langkah-title">
+            <p class="block-label">STEP-BY-STEP</p>
+            <h4 id="vc-langkah-title">Tutorial Langkah demi Langkah</h4>
+            <p class="note-left">Tampilan Vercel bisa berubah sewaktu-waktu, sehingga nama tombol mungkin sedikit berbeda dari yang tertulis di sini.</p>
+            <ol class="steps">
+              <li>
+                <h5>Buat akun Vercel dan hubungkan GitHub</h5>
+                <p>Buka <a href="https://vercel.com/" target="_blank" rel="noopener noreferrer">vercel.com</a>, klik <strong>Sign Up</strong>, lalu pilih <strong>Continue with GitHub</strong>. Setujui izin yang diminta.</p>
+              </li>
+              <li>
+                <h5>Mulai project baru</h5>
+                <p>Di dashboard Vercel, klik <strong>Add New…</strong>, lalu pilih <strong>Project</strong>.</p>
+              </li>
+              <li>
+                <h5>Impor repository GitHub</h5>
+                <p>Pada <strong>Import Git Repository</strong>, cari repository websitemu lalu klik <strong>Import</strong>. Jika repository belum muncul, beri Vercel izin untuk mengakses repository itu di GitHub, lalu kembali ke halaman ini.</p>
+              </li>
+              <li>
+                <h5>Atur konfigurasi project</h5>
+                <p>Untuk website HTML, CSS, dan JavaScript biasa, pengaturannya cukup sederhana:</p>
+                <ul class="check-list">
+                  <li><strong>Framework Preset:</strong> pilih <strong>Other</strong> bila tidak terdeteksi otomatis.</li>
+                  <li><strong>Root Directory:</strong> biarkan <code>./</code>.</li>
+                  <li><strong>Build Command</strong> dan <strong>Output Directory:</strong> biarkan kosong atau bawaan.</li>
+                </ul>
+              </li>
+              <li>
+                <h5>Klik Deploy</h5>
+                <p>Klik <strong>Deploy</strong> dan tunggu prosesnya selesai.</p>
+              </li>
+              <li>
+                <h5>Buka website yang sudah online</h5>
+                <p>Setelah berhasil, Vercel menampilkan layar sukses beserta alamat websitemu, biasanya berakhiran <code>.vercel.app</code>. Klik pratinjau atau alamat itu untuk membukanya. Kamu juga bisa menemukannya di dashboard project.</p>
+              </li>
+              <li>
+                <h5>Perbarui website setelah mengubah file di GitHub</h5>
+                <p>Ubah file di GitHub dan klik <strong>Commit changes</strong> pada branch utama (biasanya <code>main</code>). Vercel akan memulai deployment baru secara otomatis. Buka tab <strong>Deployments</strong> untuk melihat statusnya, lalu muat ulang websitemu setelah selesai.</p>
+                <p>Perubahan di branch lain biasanya dibuat sebagai <em>preview deployment</em>, yaitu versi percobaan yang terpisah dari website utama.</p>
+              </li>
+            </ol>
+          </section>
+
+          <section class="guide-block" id="vc-tips" aria-labelledby="vc-tips-title">
+            <p class="block-label">TIPS &amp; TROUBLESHOOTING</p>
+            <h4 id="vc-tips-title">Tips &amp; Masalah Umum</h4>
+            <div class="faq">
+              <details><summary>Website menampilkan 404 / NOT_FOUND</summary><p>Pastikan <code>index.html</code> ada di folder utama repository dan <strong>Root Directory</strong> masih <code>./</code>. Jika file berada di dalam folder lain, pindahkan ke folder utama atau atur Root Directory ke folder itu.</p></details>
+              <details><summary>Repository tidak muncul di daftar impor</summary><p>Beri Vercel izin untuk mengakses repository itu lewat pengaturan GitHub App, lalu muat ulang halaman impor.</p></details>
+              <details><summary>Website tidak berubah setelah saya mengedit file</summary><p>Pastikan perubahan sudah di-commit ke branch utama. Cek tab <strong>Deployments</strong> sampai statusnya selesai, lalu muat ulang halaman dengan <kbd>Ctrl</kbd> + <kbd>F5</kbd> agar tidak memakai cache lama.</p></details>
+              <details><summary>Gambar, CSS, atau font tidak muncul</summary><p>Periksa penulisan nama file dan folder di kode, termasuk huruf besar dan kecil. Pastikan filenya juga ada di repository.</p></details>
+              <details><summary>Saya bingung memilih Framework Preset</summary><p>Untuk HTML, CSS, dan JavaScript biasa, pilih <strong>Other</strong>. Kamu tidak perlu mengisi perintah build.</p></details>
+            </div>
+            <p class="callout"><strong>Penting:</strong> jangan menaruh password, token, atau kunci rahasia di file websitemu, karena website yang sudah online bisa dilihat siapa saja.</p>
+            <h5>Tautan resmi</h5>
+            <ul class="link-list">
+              <li><a href="https://vercel.com/" target="_blank" rel="noopener noreferrer">Vercel ↗</a></li>
+              <li><a href="https://vercel.com/docs/git" target="_blank" rel="noopener noreferrer">Dokumentasi resmi: Git di Vercel ↗</a></li>
+            </ul>
+          </section>
+        </article>
+      </div>
+      <img class="kiyyo guide-mascot" src="assets/mascot/kiyyo.webp" alt="Kiyyo, maskot simplerobotic" width="446" height="473">
+    </section>
+
+    <section class="section soft-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">ABOUT</p>
+        <h2>Tentang simplerobotic</h2>
+      </div>
+      <p class="about-copy">simplerobotic adalah ruang belajar untuk mengenal robotik, mencoba proyek, dan memahami teknologi melalui panduan yang sederhana. Bagian ini dapat disesuaikan lagi dengan cerita resmi pembuat website.</p>
+    </section>
+
+    <section class="section reflection-section" id="skl">
+      <div class="section-heading">
+        <p class="eyebrow">CATATAN PENULIS</p>
+        <h2>Pembelajaran dari SKL</h2>
+        <p class="placeholder-copy">Bagian refleksi pribadi akan diisi menggunakan tulisan asli penulis. Jangan dibuatkan atau dikarang oleh AI.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><a class="brand footer-brand" href="#home"><span class="brand-mark">S</span><span>simplerobotic</span></a><p>Start your robotics journey here!</p></div>
+    <div><h3>Navigasi</h3><a href="#home">Beranda</a><a href="#showcase">Proyek</a><a href="#guides">Panduan Belajar</a><a href="#about">Tentang</a></div>
+    <div><h3>Ikuti Kami</h3><span>Instagram: @simple.robotic</span><span>TikTok: @simple.robotic</span><span>YouTube: @simple.robotic</span><span>GitHub: @simple.robotic</span></div>
+    <p class="copyright">© 2026 simplerobotic. All rights reserved.</p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
